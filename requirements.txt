@@ -1,0 +1,8 @@
+# Lab 3: Sequence-to-Sequence Models (French -> English NMT)
+# Note 1: `transformers` is used ONLY for BPE tokenization.
+torch>=2.0.0
+transformers>=4.30.0
+tokenizers>=0.13.0
+matplotlib>=3.6.0
+numpy>=1.22.0
+pytest>=7.0.0
