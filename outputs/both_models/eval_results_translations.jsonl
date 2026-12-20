@@ -1,0 +1,486 @@
+{"fr": "on peut me faire confiance .", "reference": "i m trustworthy .", "Transformer": "i m beginning to go .", "RNN": "i m very confident ."}
+{"fr": "je ne suis pas malheureux .", "reference": "i m not miserable .", "Transformer": "i m not offended .", "RNN": "i m not unhappy ."}
+{"fr": "je vais prendre ma voiture .", "reference": "i m going to take my car .", "Transformer": "i m going to my car .", "RNN": "i m going to take my car ."}
+{"fr": "il adore les chats .", "reference": "he s a cat lover .", "Transformer": "he is in english .", "RNN": "he is fond of cats ."}
+{"fr": "j en suis contente .", "reference": "i m happy with that .", "Transformer": "i m glad for it .", "RNN": "i m happy with it ."}
+{"fr": "ils sont en dessous .", "reference": "they re downstairs .", "Transformer": "they re kidding .", "RNN": "they re downstairs ."}
+{"fr": "je ne suis pas ton ennemi .", "reference": "i am not your enemy .", "Transformer": "i m not your enemy .", "RNN": "i m not your enemy ."}
+{"fr": "il n est pas idiot .", "reference": "he is not stupid .", "Transformer": "he s not wrong .", "RNN": "he s not stupid ."}
+{"fr": "elles ont la frousse .", "reference": "they re jittery .", "Transformer": "they re coming .", "RNN": "they re jittery ."}
+{"fr": "je ne suis pas celle que tu penses .", "reference": "i m not who you think i am .", "Transformer": "i m not one who you .", "RNN": "i m not who you think i am ."}
+{"fr": "vous me mettez mal a l aise .", "reference": "you re embarrassing me .", "Transformer": "you re totally serious .", "RNN": "you re embarrassing me ."}
+{"fr": "c est toi le professeur .", "reference": "you re the teacher .", "Transformer": "you re the teacher .", "RNN": "you re the teacher ."}
+{"fr": "elle sourit avec bonheur .", "reference": "she smiled happily .", "Transformer": "she showed him in his artist .", "RNN": "she smiled a good swimmer ."}
+{"fr": "je ne suis pas devin .", "reference": "i m not a psychic .", "Transformer": "i m not desperate .", "RNN": "i m not dumb ."}
+{"fr": "vous allez perdre .", "reference": "you re going to lose .", "Transformer": "you re going to!", "RNN": "you re going to lose ."}
+{"fr": "vous me touchez .", "reference": "you re touching me .", "Transformer": "you re new .", "RNN": "you re tou ."}
+{"fr": "je pars aujourd hui .", "reference": "i m leaving today .", "Transformer": "i m going today .", "RNN": "i m leaving today ."}
+{"fr": "je ne suis pas une sainte .", "reference": "i m no saint .", "Transformer": "i m no saint .", "RNN": "i m not a saint ."}
+{"fr": "je suis puissant .", "reference": "i m powerful .", "Transformer": "i m powerful .", "RNN": "i m powerful ."}
+{"fr": "vous n etes qu un lache .", "reference": "you re nothing but a coward .", "Transformer": "you re no student .", "RNN": "you re just a coward ."}
+{"fr": "je suis fier de vous tous .", "reference": "i m proud of you all .", "Transformer": "i m proud of you .", "RNN": "i m proud of you all ."}
+{"fr": "vous etes un merveilleux ami .", "reference": "you re a wonderful friend .", "Transformer": "you re a teacher .", "RNN": "you re a wonderful friend ."}
+{"fr": "il a l habitude des ordinateurs .", "reference": "he is familiar with computers .", "Transformer": "he is fond of the trip .", "RNN": "he s in the best ."}
+{"fr": "vous etes plus grands que moi .", "reference": "you re taller than i am .", "Transformer": "you re taller than me .", "RNN": "you re taller than me ."}
+{"fr": "vous avez peur pas vrai ?", "reference": "you re afraid aren t you ?", "Transformer": "you re afraid aren t you ?", "RNN": "you re afraid aren t you ?"}
+{"fr": "je ne fais pas partie de leur bande .", "reference": "i m not one of them .", "Transformer": "i m not one of the car .", "RNN": "i m not one of them ."}
+{"fr": "vous etes tres comprehensives .", "reference": "you re very understanding .", "Transformer": "you re very timid .", "RNN": "you re very understanding ."}
+{"fr": "vous vous approchez .", "reference": "you re getting closer .", "Transformer": "you re studying now .", "RNN": "you re putting ."}
+{"fr": "vous dites toujours ca .", "reference": "you re always saying that .", "Transformer": "you re always likely to me .", "RNN": "you re always saying that ."}
+{"fr": "je conte une histoire .", "reference": "i am telling a story .", "Transformer": "i m wearing a american person .", "RNN": "i m eating a letter ."}
+{"fr": "il est photographe professionnel .", "reference": "he s a professional photographer .", "Transformer": "he is a terrible person .", "RNN": "he s addicted ."}
+{"fr": "vous etes incroyables .", "reference": "you re incredible .", "Transformer": "you re amazing .", "RNN": "you re amazing ."}
+{"fr": "je suis desole .", "reference": "i m sorry .", "Transformer": "i m sorry .", "RNN": "i m sorry ."}
+{"fr": "elle lui sourit avec gene .", "reference": "she smiled at him uneasily .", "Transformer": "she scolded him with him .", "RNN": "she smiled at him ."}
+{"fr": "nous sommes freres .", "reference": "we re brothers .", "Transformer": "we re loud .", "RNN": "we re brothers ."}
+{"fr": "vous n etes pas fatiguees si ?", "reference": "you re not tired are you ?", "Transformer": "you re not tired aren t you ?", "RNN": "you re not tired are you ?"}
+{"fr": "nous sommes debout .", "reference": "we re standing .", "Transformer": "we re right .", "RNN": "we re up ."}
+{"fr": "je casse mes nouvelles chaussures .", "reference": "i m breaking in my new shoes .", "Transformer": "i m making my own car .", "RNN": "i am doubt my homework ."}
+{"fr": "je crains de vous avoir offense .", "reference": "i m afraid i ve offended you .", "Transformer": "i m afraid i hurt you .", "RNN": "i m afraid i ve offended you ."}
+{"fr": "vous conduisez comme un tare !", "reference": "you re driving like a maniac !", "Transformer": "you re quite strong too .", "RNN": "you re such an idiot !"}
+{"fr": "je suis heureux ici .", "reference": "i m happy here .", "Transformer": "i m happy here .", "RNN": "i m happy here ."}
+{"fr": "il est en bonne condition physique .", "reference": "he is in good physical condition .", "Transformer": "he is in good man of practice .", "RNN": "he s in good physical condition ."}
+{"fr": "elles le font comme il faut .", "reference": "they re doing it right .", "Transformer": "they re doing that tom .", "RNN": "they re doing it right ."}
+{"fr": "nous y sommes actuellement .", "reference": "we re here now .", "Transformer": "we re in now .", "RNN": "we re on it ."}
+{"fr": "je vais etre votre institutrice .", "reference": "i m going to be your teacher .", "Transformer": "i m going to be your teacher .", "RNN": "i m going to be your teacher ."}
+{"fr": "elle adore chanter de vieilles chansons .", "reference": "she is fond of singing old songs .", "Transformer": "she is getting old old old .", "RNN": "she s fond ."}
+{"fr": "nous sommes en train de bouger .", "reference": "we re moving .", "Transformer": "we re leaving .", "RNN": "we re moving ."}
+{"fr": "on vous demande au telephone .", "reference": "you re wanted on the telephone .", "Transformer": "you re trying to go .", "RNN": "you re wanted on the phone ."}
+{"fr": "vous etes nouvelles ici n est ce pas ?", "reference": "you re new here aren t you ?", "Transformer": "you re one aren t you ?", "RNN": "you re new here aren t you ?"}
+{"fr": "tu es trop confiante .", "reference": "you re too trusting .", "Transformer": "you re too fat .", "RNN": "you re too trusting ."}
+{"fr": "nous en avons completement termine ici .", "reference": "we re all done here .", "Transformer": "we re almost here .", "RNN": "we re done here ."}
+{"fr": "tu es fort effronte .", "reference": "you re very forward .", "Transformer": "you re very forward .", "RNN": "you re very forward ."}
+{"fr": "je suis sure qu il reussira .", "reference": "i am sure of his success .", "Transformer": "i m sure that he will succeed .", "RNN": "i m sure that he will succeed ."}
+{"fr": "je ne suis toujours pas sure .", "reference": "i m still not sure .", "Transformer": "i m still not sure .", "RNN": "i m still not sure ."}
+{"fr": "je ne suis pas si malin .", "reference": "i m not all that smart .", "Transformer": "i m not so curious .", "RNN": "i m not that smart ."}
+{"fr": "j ai honte de moi meme .", "reference": "i m ashamed of myself .", "Transformer": "i m ashamed of the father .", "RNN": "i m ashamed of myself ."}
+{"fr": "tu es trop vieux pour moi .", "reference": "you re too old for me .", "Transformer": "you re too old for me .", "RNN": "you re too old for me ."}
+{"fr": "vous etes tres gentils .", "reference": "you re very nice .", "Transformer": "you re very nice .", "RNN": "you re very nice ."}
+{"fr": "ils sont acteurs .", "reference": "they are actors .", "Transformer": "they re in tv .", "RNN": "they re asian ."}
+{"fr": "je crains que nous ne puissions vous aider .", "reference": "i m afraid we can t help you .", "Transformer": "i m afraid i don t help you .", "RNN": "i m afraid we can t help you ."}
+{"fr": "vous etes un amour !", "reference": "you re a doll !", "Transformer": "you re a love !", "RNN": "you re such an idiot !"}
+{"fr": "tu es oublieuse .", "reference": "you re forgetful .", "Transformer": "you re resilient .", "RNN": "you re forgetful ."}
+{"fr": "vous n etes pas de mes amis .", "reference": "you re no friend of mine .", "Transformer": "you re not my friends .", "RNN": "you re not my friends ."}
+{"fr": "nous sommes certains .", "reference": "we re certain .", "Transformer": "we re sure .", "RNN": "we re commit ."}
+{"fr": "t es une drole de fille .", "reference": "you re a funny girl .", "Transformer": "you re a funny girl .", "RNN": "you re a funny gal ."}
+{"fr": "vous etes tres belle .", "reference": "you are very beautiful .", "Transformer": "you re very beautiful .", "RNN": "you re very beautiful ."}
+{"fr": "je suis content que ca vous rende heureuse .", "reference": "i m glad that makes you happy .", "Transformer": "i m glad that makes you happy .", "RNN": "i m glad that makes you happy ."}
+{"fr": "j en ai marre de toi .", "reference": "i m sick of you .", "Transformer": "i m tired of you .", "RNN": "i m fed up with you ."}
+{"fr": "vous etes toujours vivants .", "reference": "you re still alive .", "Transformer": "you re still alive .", "RNN": "you re still alive ."}
+{"fr": "elles sont mignonnes .", "reference": "they re cute .", "Transformer": "they re old .", "RNN": "they re kind ."}
+{"fr": "je me rejouis que tout soit termine .", "reference": "i m delighted that it s all over .", "Transformer": "i m glad all all all .", "RNN": "i m glad i remember ."}
+{"fr": "vous n interrompez rien du tout .", "reference": "you re not interrupting anything .", "Transformer": "you re not telling that interesting .", "RNN": "you re not selling at all ."}
+{"fr": "tu n es plus le bienvenu ici .", "reference": "you are no longer welcome here .", "Transformer": "you re not welcome here .", "RNN": "you re no longer welcome here ."}
+{"fr": "tu es tres elegant .", "reference": "you re very sophisticated .", "Transformer": "you re very sophisticated .", "RNN": "you re very sophisticated ."}
+{"fr": "vous etes endurants .", "reference": "you re resilient .", "Transformer": "you re resilient .", "RNN": "you re resilient ."}
+{"fr": "vous etes fort raffinees .", "reference": "you re very sophisticated .", "Transformer": "you re very sophisticated .", "RNN": "you re very sophisticated ."}
+{"fr": "je suis innocent .", "reference": "i m an innocent man .", "Transformer": "i m innocent .", "RNN": "i m innocent ."}
+{"fr": "nous sommes a l interieur .", "reference": "we re inside .", "Transformer": "we re in students .", "RNN": "we re inside ."}
+{"fr": "tu es tres grand .", "reference": "you re very tall .", "Transformer": "you re very tall .", "RNN": "you re very tall ."}
+{"fr": "je suis tres content de te revoir .", "reference": "i m very glad to see you again .", "Transformer": "i m very glad to see you again .", "RNN": "i m very glad to see you again ."}
+{"fr": "je suis desole si je t ai derangee .", "reference": "i m sorry if i disturbed you .", "Transformer": "i m sorry if i disturbed you .", "RNN": "i m sorry if i disturbed you ."}
+{"fr": "je suis prepare .", "reference": "i m prepared .", "Transformer": "i m ready .", "RNN": "i m prepared ."}
+{"fr": "vous etes vraiment magnifique .", "reference": "you re really gorgeous .", "Transformer": "you re really young .", "RNN": "you re really gorgeous ."}
+{"fr": "vous etes fort avisees .", "reference": "you re very wise .", "Transformer": "you re very wise .", "RNN": "you re very wise ."}
+{"fr": "elle est vraiment attentive et patiente .", "reference": "she is very thoughtful and patient .", "Transformer": "she is really patient of cute .", "RNN": "she is really pretty and tidy ."}
+{"fr": "elle va beaucoup mieux aujourd hui .", "reference": "she s much better today .", "Transformer": "she is very better today .", "RNN": "she is much better today ."}
+{"fr": "tu es un merveilleux ami .", "reference": "you re a wonderful friend .", "Transformer": "you re a teacher .", "RNN": "you re a wonderful friend ."}
+{"fr": "elle a eu du mal a se lever .", "reference": "she struggled to get up .", "Transformer": "she is looking forward to music .", "RNN": "she strugled to get up ."}
+{"fr": "vous etes nerveusement use .", "reference": "you re a nervous wreck .", "Transformer": "you re a nice .", "RNN": "you re a nervous wreck ."}
+{"fr": "c est ma camarade de classe .", "reference": "she s my classmate .", "Transformer": "he is my best age .", "RNN": "he s my classmates ."}
+{"fr": "vous etes plein de surprises .", "reference": "you re full of surprises .", "Transformer": "you re crazy about it .", "RNN": "you re very talented ."}
+{"fr": "je suis plus fort desormais .", "reference": "i m stronger now .", "Transformer": "i m smarter now .", "RNN": "i m strong enough ."}
+{"fr": "nous sommes tous convaincus de son innocence .", "reference": "we are all convinced of his innocence .", "Transformer": "we re all supposed to his success .", "RNN": "we are all on his own ."}
+{"fr": "je suis guerie .", "reference": "i m cured .", "Transformer": "i m punctual .", "RNN": "i m lazy ."}
+{"fr": "vous anticipez toujours des ennuis .", "reference": "you re always anticipating trouble .", "Transformer": "you re always in danger .", "RNN": "you re always disagreeing ."}
+{"fr": "il est a la recherche d un emploi .", "reference": "he is looking for a job .", "Transformer": "he is looking for a car .", "RNN": "he s in a gentleman ."}
+{"fr": "je me rejouis que tu sois venu .", "reference": "i m glad you came over .", "Transformer": "i m glad you brought that .", "RNN": "i m glad you re that ."}
+{"fr": "tu es trop suspicieuse de tout .", "reference": "you re too suspicious about everything .", "Transformer": "you re too loud .", "RNN": "you re too suspicious about everything ."}
+{"fr": "nous achetons .", "reference": "we re buying .", "Transformer": "we re leaving .", "RNN": "we re staying ."}
+{"fr": "vous etes soucieuses n est ce pas ?", "reference": "you re worried aren t you ?", "Transformer": "you re worried aren t you ?", "RNN": "you re disappointed aren t you ?"}
+{"fr": "elle se tenait pres de lui .", "reference": "she stood close to him .", "Transformer": "she showed him .", "RNN": "she stood by him ."}
+{"fr": "vous etes plutot bon .", "reference": "you re pretty good .", "Transformer": "you re kind of me .", "RNN": "you re pretty good ."}
+{"fr": "nous sommes conservateurs .", "reference": "we re conservative .", "Transformer": "we re out of fun .", "RNN": "we re separated ."}
+{"fr": "ils sont en train de se disputer .", "reference": "they are arguing .", "Transformer": "they re losing .", "RNN": "they re arguing ."}
+{"fr": "ils sont artistes .", "reference": "they are artists .", "Transformer": "they are japanese .", "RNN": "they are artist ."}
+{"fr": "je suis un peu desoriente .", "reference": "i m a little confused .", "Transformer": "i m all dead .", "RNN": "i m a little confused ."}
+{"fr": "il n est pas la en ce moment .", "reference": "he isn t here now .", "Transformer": "he s not home in home .", "RNN": "he s not the right now ."}
+{"fr": "ca ne m amuse pas .", "reference": "i m not amused .", "Transformer": "i m not telling this .", "RNN": "i m not helping ."}
+{"fr": "je suis tres conscient du danger .", "reference": "i m very much aware of the danger .", "Transformer": "i m very aware of him .", "RNN": "i m very aware of the danger ."}
+{"fr": "t es bon .", "reference": "you re good .", "Transformer": "you re good .", "RNN": "you re good ."}
+{"fr": "ils ne sont pas chers .", "reference": "they re not expensive .", "Transformer": "they re not angry .", "RNN": "they re not expensive ."}
+{"fr": "vous etes le seul a me comprendre .", "reference": "you re the only one who understands me .", "Transformer": "you re the one who trained me .", "RNN": "you re the one who understands me ."}
+{"fr": "je suis mariee .", "reference": "i m married .", "Transformer": "i m married .", "RNN": "i m married ."}
+{"fr": "tu es voyante .", "reference": "you re psychic .", "Transformer": "you re normal .", "RNN": "you re totally ."}
+{"fr": "vous etes en grave danger .", "reference": "you re in serious danger .", "Transformer": "you re in danger .", "RNN": "you re in serious danger ."}
+{"fr": "vous etes mignonne dans votre genre .", "reference": "you re kind of cute .", "Transformer": "you re kind of cute .", "RNN": "you re kind of cute ."}
+{"fr": "je suis tres serieux .", "reference": "i m very serious .", "Transformer": "i m very serious .", "RNN": "i m very serious ."}
+{"fr": "il n est pas digne de vous .", "reference": "he s not worthy of you .", "Transformer": "he is not kind of you .", "RNN": "he s not worthy to you ."}
+{"fr": "je mange une pomme .", "reference": "i am eating an apple .", "Transformer": "i m leaving .", "RNN": "i m eating an apple ."}
+{"fr": "je fais attention a ne pas trop depenser .", "reference": "i m careful not to spend too much .", "Transformer": "i m m just really confused .", "RNN": "i m still not too ."}
+{"fr": "il est toujours debout .", "reference": "he is still standing .", "Transformer": "he is always tired .", "RNN": "he is still full ."}
+{"fr": "je suis un peu fatigue .", "reference": "i m a bit tired .", "Transformer": "i m a little tired .", "RNN": "i m a little bit tired ."}
+{"fr": "nous sortons .", "reference": "we re going out .", "Transformer": "we re lying .", "RNN": "we re managing ."}
+{"fr": "je ne suis pas actuellement arme .", "reference": "i m now unarmed .", "Transformer": "i m not late now .", "RNN": "i m not certain ."}
+{"fr": "je suis heureux que tu sois la .", "reference": "i m happy you re here .", "Transformer": "i m glad you re here .", "RNN": "i m happy you re here ."}
+{"fr": "c est un celebre compositeur .", "reference": "he is a famous composer .", "Transformer": "he is a a coward .", "RNN": "he s a jerk ."}
+{"fr": "je te donne une occasion .", "reference": "i m giving you an opportunity .", "Transformer": "i m giving you have a letter .", "RNN": "i m giving an e you a stor ."}
+{"fr": "il est tres competent en anglais .", "reference": "he is proficient in english .", "Transformer": "he is very interested in english .", "RNN": "he is very popular ."}
+{"fr": "je suis parfaitement heureuse .", "reference": "i m perfectly happy .", "Transformer": "i m really happy .", "RNN": "i m perfectly happy ."}
+{"fr": "je crains que tu t egares .", "reference": "i am afraid that you will get lost .", "Transformer": "i m afraid that you can .", "RNN": "i m afraid that you will get lost ."}
+{"fr": "tu me bloques la vue .", "reference": "you re blocking my view .", "Transformer": "you re wasting the truth .", "RNN": "you re blocking my view ."}
+{"fr": "je suis patiente .", "reference": "i m patient .", "Transformer": "i m patient .", "RNN": "i m patient ."}
+{"fr": "je vous en prie .", "reference": "you re welcome .", "Transformer": "you re early .", "RNN": "i m begging you ."}
+{"fr": "nous sommes certaines .", "reference": "we re certain .", "Transformer": "we re sure .", "RNN": "we re starved ."}
+{"fr": "nous sommes a egalite .", "reference": "we are even .", "Transformer": "we re coming .", "RNN": "we re back ."}
+{"fr": "tu es talentueux .", "reference": "you re talented .", "Transformer": "you re talented .", "RNN": "you re talented ."}
+{"fr": "vous etes la meilleure .", "reference": "you re the best .", "Transformer": "you re the student .", "RNN": "you re the teacher ."}
+{"fr": "je suis fier de toi .", "reference": "i m proud of you .", "Transformer": "i m proud of you .", "RNN": "i m proud of you ."}
+{"fr": "je suis tres heureux de vous rencontrer .", "reference": "i m very glad to meet you .", "Transformer": "i m very happy to you .", "RNN": "i m very glad to meet you ."}
+{"fr": "je suis incontrolable .", "reference": "i m out of control .", "Transformer": "i m afraid of them .", "RNN": "i m astonished ."}
+{"fr": "je ne suis pas grincheuse .", "reference": "i m not cranky .", "Transformer": "i m not making own .", "RNN": "i m not cranky ."}
+{"fr": "il est en colere apres toi .", "reference": "he is angry with you .", "Transformer": "he is mad at you .", "RNN": "he s mad at you ."}
+{"fr": "vous etes malin .", "reference": "you re clever .", "Transformer": "you re clever .", "RNN": "you re clever ."}
+{"fr": "c est toi le maitre .", "reference": "you re the master .", "Transformer": "you re the oldest .", "RNN": "you re the teacher ."}
+{"fr": "vous mentez mal .", "reference": "you re a bad liar .", "Transformer": "you re lying .", "RNN": "you re lying ."}
+{"fr": "je maigris .", "reference": "i m losing weight .", "Transformer": "i m surprised .", "RNN": "i m retired ."}
+{"fr": "c est mon heros .", "reference": "he s my hero .", "Transformer": "he s my father .", "RNN": "he s my hero ."}
+{"fr": "je suis egalement pensionne .", "reference": "i m retired too .", "Transformer": "i m resilient .", "RNN": "i m retired too ."}
+{"fr": "nous sommes sous son commandement .", "reference": "we are under his command .", "Transformer": "we re on the same mother .", "RNN": "we re under his own ."}
+{"fr": "elle chanta mieux que lui .", "reference": "she sang better than him .", "Transformer": "she showed him him .", "RNN": "she sang better than him ."}
+{"fr": "il est de loin le meilleur des etudiants .", "reference": "he is by far the best student .", "Transformer": "he is reading the best child .", "RNN": "he is by the best student ."}
+{"fr": "elle est plus agee que tom .", "reference": "she s older than tom .", "Transformer": "she is smarter than tom .", "RNN": "she s younger than tom ."}
+{"fr": "j ai une faim de loup .", "reference": "i m as hungry as a bear .", "Transformer": "i m very hungry .", "RNN": "i m very hungry ."}
+{"fr": "tu es tellement previsible !", "reference": "you re so predictable .", "Transformer": "you re so my own mother .", "RNN": "you re so bossy ."}
+{"fr": "nous sommes surpris .", "reference": "we re surprised .", "Transformer": "we re surprised .", "RNN": "we re surprised ."}
+{"fr": "je joins trois fichiers .", "reference": "i m attaching three files .", "Transformer": "i m aware of him .", "RNN": "i m unlucky ."}
+{"fr": "je suis votre et vous etes mienne .", "reference": "i am yours and you are mine .", "Transformer": "i m your hurt you .", "RNN": "i am yours and you ."}
+{"fr": "vous restez avec tom n est ce pas ?", "reference": "you re staying with tom right ?", "Transformer": "you re afraid aren t you ?", "RNN": "you re staying with tom aren t you ?"}
+{"fr": "vous etes exactement comme votre mere .", "reference": "you re just like your mother .", "Transformer": "you re just like your mother .", "RNN": "you re just like your mother ."}
+{"fr": "vous etes la maitresse .", "reference": "you re the master .", "Transformer": "you re the leader .", "RNN": "you re the master ."}
+{"fr": "je ne vais pas vous faire de mal .", "reference": "i m not going to hurt you .", "Transformer": "i m not going to help you .", "RNN": "i m not going to hurt you ."}
+{"fr": "je suis minutieuse .", "reference": "i m thorough .", "Transformer": "i m forgiven .", "RNN": "i m astonished ."}
+{"fr": "je ne vais pas m impliquer .", "reference": "i am not getting involved .", "Transformer": "i m not going shopping .", "RNN": "i m not going to get involved ."}
+{"fr": "je suppose que c est votre pere .", "reference": "i m assuming this is your father .", "Transformer": "i m afraid of your father .", "RNN": "i m just like your father ."}
+{"fr": "je descends au prochain arret .", "reference": "i m getting off at the next stop .", "Transformer": "i m fond of french .", "RNN": "i m going on the phone ."}
+{"fr": "il est en train d arriver .", "reference": "he s coming .", "Transformer": "he s just dressed .", "RNN": "he is lying ."}
+{"fr": "tu es vilaine .", "reference": "you are naughty .", "Transformer": "you re smarter .", "RNN": "you re naughty ."}
+{"fr": "il est lyceen .", "reference": "he s a high school student .", "Transformer": "he is single .", "RNN": "he s the high school ."}
+{"fr": "je prends mon apres midi demain .", "reference": "i m taking tomorrow afternoon off .", "Transformer": "i m making my book .", "RNN": "i m taking my tomorrow ."}
+{"fr": "il sort avec ma fille .", "reference": "he s dating my daughter .", "Transformer": "he s out of my mother .", "RNN": "he s looking with my daughter ."}
+{"fr": "vous n etes pas ma mere .", "reference": "you aren t my mother .", "Transformer": "you re not my mother .", "RNN": "you re not my mother ."}
+{"fr": "tu es toujours en train de me tarabuster .", "reference": "you re always nagging me .", "Transformer": "you re always complaining .", "RNN": "you re always nagging nagging me ."}
+{"fr": "il a le cancer des poumons .", "reference": "he s got lung cancer .", "Transformer": "he is addicted .", "RNN": "he s on the last legs ."}
+{"fr": "elle begaye quand elle se sent nerveuse .", "reference": "she stammers when she feels nervous .", "Transformer": "she spoke to be dressed .", "RNN": "she smiled in the face ."}
+{"fr": "vous etes vraiment egoiste .", "reference": "you re really selfish .", "Transformer": "you re really selfish .", "RNN": "you re really selfish ."}
+{"fr": "je suis heureuse moi aussi .", "reference": "i m happy too .", "Transformer": "i m happy as me .", "RNN": "i m happy too ."}
+{"fr": "tu preches un convaincu .", "reference": "you re preaching to the choir .", "Transformer": "you re doing the truth .", "RNN": "you re preaching to the choir ."}
+{"fr": "je suis un peu malade .", "reference": "i m a little sick .", "Transformer": "i m a little ill .", "RNN": "i m a little ill ."}
+{"fr": "je suis impatient de voir ton pere .", "reference": "i m looking forward to seeing your father .", "Transformer": "i m looking forward to your father .", "RNN": "i m impatient to see your father ."}
+{"fr": "il est desormais dans une situation tres difficile .", "reference": "he is now in a very difficult situation .", "Transformer": "he is in a man of everybody .", "RNN": "he s a very hard worker ."}
+{"fr": "ils sont mignons .", "reference": "they re cute .", "Transformer": "they re kind .", "RNN": "they re kind ."}
+{"fr": "nous allons dans la mauvaise direction .", "reference": "we re going the wrong way .", "Transformer": "we re going on the cold .", "RNN": "we re going to the day ."}
+{"fr": "vous n etes pas trop en retard .", "reference": "you re not too late .", "Transformer": "you re not too late .", "RNN": "you re not too late ."}
+{"fr": "vous ne visez pas assez haut .", "reference": "you re not aiming high enough .", "Transformer": "you re not complaining .", "RNN": "you re not fast enough ."}
+{"fr": "j en ai plus qu assez de lire .", "reference": "i m sick and tired of reading .", "Transformer": "i m fed him with him .", "RNN": "i m more tired of reading ."}
+{"fr": "vous etes inquietes n est ce pas ?", "reference": "you re worried aren t you ?", "Transformer": "you re worried aren t you ?", "RNN": "you re disappointed aren t you ?"}
+{"fr": "vous etes tellement gentils !", "reference": "you re so sweet .", "Transformer": "you re so old .", "RNN": "you re so sweet ."}
+{"fr": "nous sommes desolees pour l interruption .", "reference": "we are sorry for the interruption .", "Transformer": "we re sorry for french tomorrow .", "RNN": "we are sorry for the interruption ."}
+{"fr": "je suis cultivee .", "reference": "i m cultured .", "Transformer": "i m english .", "RNN": "i m exhausted ."}
+{"fr": "nous sommes deprimes .", "reference": "we re depressed .", "Transformer": "we re winning .", "RNN": "we re relaxed ."}
+{"fr": "je prends soin de moi .", "reference": "i m looking after myself .", "Transformer": "i m taking french .", "RNN": "i m taking a way ."}
+{"fr": "tu as parfaitement raison .", "reference": "you re absolutely right .", "Transformer": "you re totally right .", "RNN": "you re totally right ."}
+{"fr": "elle est active .", "reference": "she is active .", "Transformer": "she is addicted .", "RNN": "she is a good swimmer ."}
+{"fr": "je suis juste ici .", "reference": "i m right here .", "Transformer": "i m just here .", "RNN": "i m just here ."}
+{"fr": "ce sont des bebes .", "reference": "they re babies .", "Transformer": "they re a artist .", "RNN": "they re traitor ."}
+{"fr": "je n y suis pas interessee .", "reference": "i m not interested in that .", "Transformer": "i m not mad .", "RNN": "i m not interested ."}
+{"fr": "je cherche un vieil homme .", "reference": "i m looking for an old man .", "Transformer": "i m looking for a man .", "RNN": "i m looking for an e man ."}
+{"fr": "c est un marcheur rapide .", "reference": "he s a fast walker .", "Transformer": "he is a terrible person .", "RNN": "he s a senior ."}
+{"fr": "je ne suis pas particulierement soucieux .", "reference": "i m not particularly worried .", "Transformer": "i m not open yet .", "RNN": "i m not particularly impressed ."}
+{"fr": "je ne suis pas completement naif .", "reference": "i m not completely naive .", "Transformer": "i m not totally naive .", "RNN": "i m not totally ."}
+{"fr": "je ne suis pas aussi malin que toi .", "reference": "i m not as smart as you .", "Transformer": "i m not as strong as you .", "RNN": "i m not as smart as you ."}
+{"fr": "tu es bien plus grand que tom .", "reference": "you re much taller than tom is .", "Transformer": "you re in taller than tom .", "RNN": "you re much younger than tom ."}
+{"fr": "je vis dans une ville .", "reference": "i m living in a town .", "Transformer": "i m in the way trouble .", "RNN": "i m reading a city ."}
+{"fr": "il est plein de nouvelles idees .", "reference": "he is full of new ideas .", "Transformer": "he is kind of trouble .", "RNN": "he is full ."}
+{"fr": "vous etes tres directes .", "reference": "you re very direct .", "Transformer": "you re very wise .", "RNN": "you re very direct ."}
+{"fr": "nous sommes veinardes .", "reference": "we re in luck .", "Transformer": "we re in luck .", "RNN": "we re in luck ."}
+{"fr": "tu es immorale .", "reference": "you re unethical .", "Transformer": "you re japanese .", "RNN": "you re unethical ."}
+{"fr": "vous etes tous prets .", "reference": "you re all set .", "Transformer": "you re all ready .", "RNN": "you re all set ."}
+{"fr": "ils sont jetables .", "reference": "they re disposable .", "Transformer": "they re amazing .", "RNN": "they re similar ."}
+{"fr": "elle n a pas de charme .", "reference": "she is curt .", "Transformer": "she is not in alone anymore .", "RNN": "she s not trying ."}
+{"fr": "elle s est assise pres de moi .", "reference": "she sat next to me .", "Transformer": "she is fond of me .", "RNN": "she sat next to me ."}
+{"fr": "je suis d un blond naturel .", "reference": "i m a natural blonde .", "Transformer": "i m a man of his performance .", "RNN": "i m being a monsteronononaldonaldonaldonaldonaldonaldonaldon ."}
+{"fr": "je crains que nous ne puissions t aider .", "reference": "i m afraid we can t help you .", "Transformer": "i m afraid i don t help you .", "RNN": "i m afraid we can t help you ."}
+{"fr": "il est probable qu il gagne le jeu .", "reference": "he is likely to win the game .", "Transformer": "he is used to the car .", "RNN": "he s likely to come ."}
+{"fr": "tu es fort talentueux .", "reference": "you re very talented .", "Transformer": "you re very talented .", "RNN": "you re very talented ."}
+{"fr": "je me deshabille .", "reference": "i m undressing .", "Transformer": "i m getting complaining .", "RNN": "i m undressing ."}
+{"fr": "nous partons a la retraite .", "reference": "we re retiring .", "Transformer": "we re leaving now .", "RNN": "we re going retired ."}
+{"fr": "elle etala une belle nappe sur une table .", "reference": "she spread a beautiful cloth on a table .", "Transformer": "she spoke as a novel at a smile .", "RNN": "she sent and a bee ."}
+{"fr": "il est fort deprime .", "reference": "he is very depressed .", "Transformer": "he s very rude .", "RNN": "he s very depressed ."}
+{"fr": "nous sommes en train de danser .", "reference": "we re dancing .", "Transformer": "we re dancing .", "RNN": "we re dancing ."}
+{"fr": "nous ne sommes pas parfaites .", "reference": "we re not perfect .", "Transformer": "we re not serious .", "RNN": "we re not even ."}
+{"fr": "vous m evitez .", "reference": "you re avoiding me .", "Transformer": "you re lying .", "RNN": "you re poisoning ."}
+{"fr": "je ne vous drague pas .", "reference": "i m not hitting on you .", "Transformer": "i m not serious .", "RNN": "i m not telling you ."}
+{"fr": "nous jouons au tennis ce week end .", "reference": "we are playing tennis this weekend .", "Transformer": "we re in the book .", "RNN": "we re volunteering ."}
+{"fr": "c est une personne particulierement interessante .", "reference": "she is a particularily interesting person .", "Transformer": "he is a smarter than tom .", "RNN": "he is a typical person ."}
+{"fr": "nous achetons des billets de cinema .", "reference": "we re buying movie tickets .", "Transformer": "we re just getting french .", "RNN": "we re sorry ."}
+{"fr": "tu plaisantes !", "reference": "you re joking !", "Transformer": "you re kidding !", "RNN": "you re kidding !"}
+{"fr": "je suis fatigue !", "reference": "i m sleepy !", "Transformer": "i m tired .", "RNN": "i m tired ."}
+{"fr": "je suis ravi que tu aies souleve ca .", "reference": "i m glad you brought that up .", "Transformer": "i m glad you liked it .", "RNN": "i m glad you brought that up ."}
+{"fr": "j ai toujours faim .", "reference": "i m always hungry .", "Transformer": "i m always hungry .", "RNN": "i m still hungry ."}
+{"fr": "elle vient de france .", "reference": "she is from france .", "Transformer": "she is eating him .", "RNN": "she s dependent from france ."}
+{"fr": "je suis indisponible .", "reference": "i m not available .", "Transformer": "i m not finished .", "RNN": "i m retired ."}
+{"fr": "elle est de mauvaise humeur .", "reference": "she s in a bad mood .", "Transformer": "she is in the child .", "RNN": "she s on the mood ."}
+{"fr": "tu es malin .", "reference": "you are sharp .", "Transformer": "you re clever .", "RNN": "you re clever ."}
+{"fr": "tu n es pas occupe maintenant si ?", "reference": "you aren t busy now are you ?", "Transformer": "you re not busy now are you ?", "RNN": "you re not busy now are you ?"}
+{"fr": "tu es un fouteur de merde .", "reference": "you are a troublemaker .", "Transformer": "you re a terrible man .", "RNN": "you re a terrible person ."}
+{"fr": "c est une enfoiree .", "reference": "she s a dog .", "Transformer": "she s a terrible wreck .", "RNN": "she s a typical ."}
+{"fr": "nous sommes toute ouie .", "reference": "we re all ears .", "Transformer": "we re all guilty .", "RNN": "we re all devastated ."}
+{"fr": "ils parlent .", "reference": "they re talking .", "Transformer": "they re staying .", "RNN": "they re talking ."}
+{"fr": "je pars ce soir .", "reference": "i m departing this evening .", "Transformer": "i m going shopping now .", "RNN": "i m leaving tonight ."}
+{"fr": "je ne suis pas sure de la raison .", "reference": "i m not sure why .", "Transformer": "i m not sure to go .", "RNN": "i m not sure why ."}
+{"fr": "je ne sais pas quoi faire .", "reference": "i m in way over my head .", "Transformer": "i m not better .", "RNN": "i m not going to do that ."}
+{"fr": "je me rejouis de te voir ici .", "reference": "i m glad to see you here .", "Transformer": "i m glad to see you here .", "RNN": "i m glad to see you here ."}
+{"fr": "je me rends compte des difficultes .", "reference": "i m aware of the difficulties .", "Transformer": "i m thinking with their performance .", "RNN": "i m going crazy about them ."}
+{"fr": "vous etes tres ouverts .", "reference": "you re very open .", "Transformer": "you re very open .", "RNN": "you re very open ."}
+{"fr": "il est souvent absent de l ecole .", "reference": "he is often absent from school .", "Transformer": "he is proud of music .", "RNN": "he is absent from school school school ."}
+{"fr": "il est fort courageux .", "reference": "he is very brave .", "Transformer": "he s very brave .", "RNN": "he is very brave ."}
+{"fr": "il est probable qu il remporte la partie .", "reference": "he is likely to win the game .", "Transformer": "he is likely to be him .", "RNN": "he is likely to win the game ."}
+{"fr": "tu es deux fois plus forte que moi .", "reference": "you are twice as strong as me .", "Transformer": "you are twice as strong as i am .", "RNN": "you are twice as strong as i am ."}
+{"fr": "je ne vais pas te revoir .", "reference": "i m not going to see you again .", "Transformer": "i m not going to see you again .", "RNN": "i m not telling you again ."}
+{"fr": "c est un etudiant de premier cycle .", "reference": "he s an undergrad .", "Transformer": "he is a student of a student .", "RNN": "he is a student student ."}
+{"fr": "vous etes tirees d affaire .", "reference": "you re off the hook .", "Transformer": "you re out of me .", "RNN": "you re off the hook ."}
+{"fr": "je suis allongee dans l herbe .", "reference": "i m lying on the grass .", "Transformer": "i m lying in the choir .", "RNN": "i m lying on the grass ."}
+{"fr": "je n en ai pas encore fini .", "reference": "i m not done yet .", "Transformer": "i m not done yet .", "RNN": "i m not finished yet ."}
+{"fr": "je n en ai pas termine .", "reference": "i m not done .", "Transformer": "i m not done .", "RNN": "i m not finished ."}
+{"fr": "il n est pas chanteur mais acteur .", "reference": "he is not a singer but an actor .", "Transformer": "he is not years older than him .", "RNN": "he is not but to me ."}
+{"fr": "je suis seule .", "reference": "i m alone .", "Transformer": "i m alone .", "RNN": "i m alone ."}
+{"fr": "ma patience est a bout .", "reference": "i am at the end of my patience .", "Transformer": "i m sorry for my time .", "RNN": "i m beginning to give up now ."}
+{"fr": "je ne vais pas signer ceci .", "reference": "i m not going to sign this .", "Transformer": "i m not going to miss this .", "RNN": "i m not going to get involved ."}
+{"fr": "nous sommes des gagneurs .", "reference": "we re winners .", "Transformer": "we re winning .", "RNN": "we re newcom ."}
+{"fr": "je suis moins heureux maintenant .", "reference": "i m not as happy now .", "Transformer": "i m glad of home .", "RNN": "i m happy happy now ."}
+{"fr": "elle est amicale avec tout le monde .", "reference": "she is friendly to everybody .", "Transformer": "she is old for him .", "RNN": "she is gracious to everyone ."}
+{"fr": "tu es sauf .", "reference": "you re safe .", "Transformer": "you re alone .", "RNN": "you re clever ."}
+{"fr": "vous etes en premier .", "reference": "you re first .", "Transformer": "you re lying .", "RNN": "you re first ."}
+{"fr": "on ne m invite pas aux fetes .", "reference": "i m not invited to parties .", "Transformer": "i m not invited that .", "RNN": "i m not your story ."}
+{"fr": "tu es toujours vivant .", "reference": "you re still alive .", "Transformer": "you re still single .", "RNN": "you re still alive ."}
+{"fr": "je suis desole ca ne se reproduira pas .", "reference": "i m sorry it won t happen again .", "Transformer": "i m sorry if i disturbed you .", "RNN": "i m sorry ."}
+{"fr": "elle parle tout haut .", "reference": "she speaks loudly .", "Transformer": "she is very attractive .", "RNN": "she speaks fairly quickly ."}
+{"fr": "nous sommes une bonne equipe .", "reference": "we re a good team .", "Transformer": "we re a good person .", "RNN": "we re a good team ."}
+{"fr": "tu gaches l atmosphere .", "reference": "you re spoiling the mood .", "Transformer": "you re amazing .", "RNN": "you re preaching to the mood ."}
+{"fr": "c est un japonais typique .", "reference": "he s a typical japanese man .", "Transformer": "he is a bad person .", "RNN": "he is a typical japanese ."}
+{"fr": "tu es trop confiant .", "reference": "you re too trusting .", "Transformer": "you re too fat .", "RNN": "you re too trusting ."}
+{"fr": "tu es paresseuse .", "reference": "you re lazy .", "Transformer": "you re lazy .", "RNN": "you re lazy ."}
+{"fr": "tu es riche n est ce pas ?", "reference": "you re wealthy aren t you ?", "Transformer": "you re rich aren t you ?", "RNN": "you re disappointed aren t you ?"}
+{"fr": "je suis en train de dormir .", "reference": "i m sleeping .", "Transformer": "i m surprised .", "RNN": "i m talking ."}
+{"fr": "je suis fiance .", "reference": "i m engaged .", "Transformer": "i m used to it .", "RNN": "i m engaged ."}
+{"fr": "je ne me sens pas offensee .", "reference": "i m not offended .", "Transformer": "i m not sleepy .", "RNN": "i m not offended ."}
+{"fr": "elle a l habitude de voyager .", "reference": "she is used to traveling .", "Transformer": "she is used to the cold .", "RNN": "she s got him ."}
+{"fr": "vous etes vraiment incroyables .", "reference": "you re really incredible .", "Transformer": "you re really powerful .", "RNN": "you re really annoying ."}
+{"fr": "en realite il n est pas l impresario .", "reference": "he is actually not the manager .", "Transformer": "he is just only who trained me .", "RNN": "he is actually not the manager ."}
+{"fr": "elles sont dans la mouise .", "reference": "they re in trouble .", "Transformer": "they re in his success .", "RNN": "they re in hot ."}
+{"fr": "je suis celle qui l a rencontre .", "reference": "i m the one who met him .", "Transformer": "i m the one who trained him .", "RNN": "i m the one who met him ."}
+{"fr": "je fais montre de patience .", "reference": "i m being patient .", "Transformer": "i m doing the car .", "RNN": "i m trying to my patience ."}
+{"fr": "j ai deja fini .", "reference": "i m already done .", "Transformer": "i m done .", "RNN": "i m already done ."}
+{"fr": "je suis cette voiture .", "reference": "i am following that car .", "Transformer": "i m for this car .", "RNN": "i m a car ."}
+{"fr": "je vais en europe la semaine prochaine .", "reference": "i am going to europe next week .", "Transformer": "i m going to love this week .", "RNN": "i m going on the next week ."}
+{"fr": "je suis plus petit que lui .", "reference": "i m shorter than him .", "Transformer": "i m smarter than him .", "RNN": "i m shorter than him ."}
+{"fr": "je cherche un bon hotel .", "reference": "i am looking for a good hotel .", "Transformer": "i m looking for a good man .", "RNN": "i m looking for a good student ."}
+{"fr": "on le dit decede .", "reference": "he is said to have died .", "Transformer": "i m giving it .", "RNN": "we re fussy ."}
+{"fr": "je suis votre et vous etes miens .", "reference": "i am yours and you are mine .", "Transformer": "i m your invited you .", "RNN": "i m your and you ."}
+{"fr": "j ai trop sommeil pour faire mes devoirs .", "reference": "i m too sleepy to do my homework .", "Transformer": "i m too sleepy to my homework .", "RNN": "i m too sleepy to my homework ."}
+{"fr": "elles sont russes .", "reference": "they are russian .", "Transformer": "they re stalling .", "RNN": "they re russ ."}
+{"fr": "je ne vais pas m evanouir .", "reference": "i m not going to pass out .", "Transformer": "i m not going to fight .", "RNN": "i m not going to get involved ."}
+{"fr": "c est un garcon intelligent .", "reference": "he is an intelligent boy .", "Transformer": "he is a liar .", "RNN": "he s a clever boy ."}
+{"fr": "vous etes tres elegantes .", "reference": "you re very sophisticated .", "Transformer": "you re very clever .", "RNN": "you re very funny ."}
+{"fr": "vous n etes pas tres amusants .", "reference": "you re not very funny .", "Transformer": "you re not very funny .", "RNN": "you re not very funny ."}
+{"fr": "je fais de mon mieux .", "reference": "i m doing my best .", "Transformer": "i m doing my best .", "RNN": "i m doing my best ."}
+{"fr": "je ne suis pas fatigue .", "reference": "i m not tired .", "Transformer": "i m not tired .", "RNN": "i m not tired ."}
+{"fr": "vous n etes pas un medecin .", "reference": "you re not a doctor .", "Transformer": "you re not a teacher .", "RNN": "you re not a doctor ."}
+{"fr": "elle etait restee la pendant un moment .", "reference": "she stayed there for a short while .", "Transformer": "she scolded him in a result .", "RNN": "she sent him a party ."}
+{"fr": "tu es l ainee .", "reference": "you re the oldest .", "Transformer": "you re the oldest .", "RNN": "you re the oldest ."}
+{"fr": "elle adore jouer au tennis .", "reference": "she is fond of playing tennis .", "Transformer": "she is a poor man of english .", "RNN": "she is playing tennis tennis ."}
+{"fr": "vous etes la meilleure .", "reference": "you re the greatest .", "Transformer": "you re the student .", "RNN": "you re the teacher ."}
+{"fr": "je vais la demander en mariage .", "reference": "i m going to propose to her .", "Transformer": "i m going to get getting married .", "RNN": "i m going to the nextage ."}
+{"fr": "elle secoua la tete .", "reference": "she shook her head .", "Transformer": "she scolded him .", "RNN": "she stood at the head ."}
+{"fr": "vous n etes pas tres ordonnees .", "reference": "you re not very tidy .", "Transformer": "you re not very understanding .", "RNN": "you re not very tidy ."}
+{"fr": "vous etes trop tendu .", "reference": "you re too tense .", "Transformer": "you re too skinny .", "RNN": "you re too tense ."}
+{"fr": "je suis en quelque sorte fatigue .", "reference": "i m sort of tired .", "Transformer": "i m proud of tired .", "RNN": "i m sort of tired ."}
+{"fr": "tu es dedans jusqu au cou .", "reference": "you re in over your head .", "Transformer": "you re in the same way .", "RNN": "you re in my head ."}
+{"fr": "c est un grand scientifique .", "reference": "he is a great scientist .", "Transformer": "he is a funny person .", "RNN": "he s a big eat ."}
+{"fr": "je le fais malgre vous .", "reference": "i m doing it in spite of you .", "Transformer": "i m leaving for you .", "RNN": "i m doing doing him ."}
+{"fr": "ton nom m est familier .", "reference": "i am familiar with your name .", "Transformer": "i m looking for your homework .", "RNN": "you re out of breath ."}
+{"fr": "nous allons simplement discuter .", "reference": "we re just going to talk .", "Transformer": "we re just going to go .", "RNN": "we re going to talk ."}
+{"fr": "il a tres peur de sa mere .", "reference": "he is very afraid of his mother .", "Transformer": "he s very afraid of her mother .", "RNN": "he is very afraid of his mother ."}
+{"fr": "je suis mouillee .", "reference": "i m wet .", "Transformer": "i m stubborn .", "RNN": "i m wet ."}
+{"fr": "vous etes epuises .", "reference": "you re exhausted .", "Transformer": "you re old .", "RNN": "you re extroverted ."}
+{"fr": "nous n allons pas y arriver .", "reference": "we re not gonna make it .", "Transformer": "we re not going back .", "RNN": "we re not going to make it ."}
+{"fr": "on est enfin seules .", "reference": "we re finally alone .", "Transformer": "we re very alone .", "RNN": "we re finally alone ."}
+{"fr": "je suis toujours occupe .", "reference": "i m busy all the time .", "Transformer": "i m always busy .", "RNN": "i m still busy ."}
+{"fr": "nous coulons .", "reference": "we re sinking .", "Transformer": "we re reading .", "RNN": "we re coming ."}
+{"fr": "nous sommes completement cool avec ca .", "reference": "we re totally cool with that .", "Transformer": "we re totally ignorant .", "RNN": "we re completely sold with this ."}
+{"fr": "il parle anglais .", "reference": "he is speaking english .", "Transformer": "he is english at english .", "RNN": "he is english english ."}
+{"fr": "vous etes fort habile .", "reference": "you re very clever .", "Transformer": "you re very clever .", "RNN": "you re very clever ."}
+{"fr": "je crains qu il commette une erreur .", "reference": "i am afraid he will make a mistake .", "Transformer": "i m afraid he will be a car .", "RNN": "i m afraid he will a mistake ."}
+{"fr": "nous ne sommes plus vraiment amies .", "reference": "we re not really friends anymore .", "Transformer": "we re not really home .", "RNN": "we re not really friends ."}
+{"fr": "tu es impossible .", "reference": "you are hopeless .", "Transformer": "you re wrong .", "RNN": "you re impossible ."}
+{"fr": "il a des problemes .", "reference": "he is in trouble .", "Transformer": "he is in trouble .", "RNN": "he s in trouble ."}
+{"fr": "il se cache .", "reference": "he s gone into hiding .", "Transformer": "he s reading .", "RNN": "he s hiding ."}
+{"fr": "je suis content que tu sois en avance .", "reference": "i m glad you re early .", "Transformer": "i m glad you re here .", "RNN": "i m glad you re early ."}
+{"fr": "j espere avoir de tes nouvelles .", "reference": "i m looking forward to hearing from you .", "Transformer": "i m interested to do my father .", "RNN": "i m afraid i ve got ."}
+{"fr": "je me rends en ville .", "reference": "i m going downtown .", "Transformer": "i m doing the car .", "RNN": "i m going down ."}
+{"fr": "j en suis consciente .", "reference": "i m aware of that .", "Transformer": "i m in the age .", "RNN": "i m aware of it ."}
+{"fr": "je ne suis plus fatigue .", "reference": "i m no longer tired .", "Transformer": "i m not tired of tired .", "RNN": "i m not tired anymore ."}
+{"fr": "il a suffisamment de volonte .", "reference": "he is willing enough .", "Transformer": "he is likely to succeed .", "RNN": "he is acquainted with theft ."}
+{"fr": "tu es faible .", "reference": "you re weak .", "Transformer": "you re safe .", "RNN": "you re weak ."}
+{"fr": "vous etes fort genereuse .", "reference": "you re very generous .", "Transformer": "you re very timid .", "RNN": "you re very generous ."}
+{"fr": "elle est une personne tres interessante .", "reference": "she s a very interesting person .", "Transformer": "she is a very than tom .", "RNN": "she is a very thoughtful ."}
+{"fr": "nous nous portons mieux sans vous .", "reference": "we re better off without you .", "Transformer": "we re eating him .", "RNN": "we re better off without you ."}
+{"fr": "c est une tres belle dame .", "reference": "she is a most beautiful lady .", "Transformer": "she is a very tall young .", "RNN": "she s a very nice boy ."}
+{"fr": "je suis toubib .", "reference": "i m a doctor .", "Transformer": "i m a teacher .", "RNN": "i m a doctor ."}
+{"fr": "elles sont a tes trousses .", "reference": "they re out to get you .", "Transformer": "they re just married .", "RNN": "they re asian ."}
+{"fr": "je vais me detendre .", "reference": "i m going to relax .", "Transformer": "i m going to drink .", "RNN": "i m going to jump ."}
+{"fr": "je ne suis pas alcoolique .", "reference": "i m not an alcoholic .", "Transformer": "i m not a student .", "RNN": "i m not perfect ."}
+{"fr": "je suis serieux .", "reference": "i m not bluffing .", "Transformer": "i m serious .", "RNN": "i m serious ."}
+{"fr": "nous le faisons pour l argent .", "reference": "we re doing this for the money .", "Transformer": "we re leaving for it .", "RNN": "we re doing the money ."}
+{"fr": "je suis aussi grand que lui .", "reference": "i m as tall as he is .", "Transformer": "i m as tall as him .", "RNN": "i m as tall as him ."}
+{"fr": "fais ce qu il te plait .", "reference": "you are welcome to do anything you like .", "Transformer": "he is glad to see you .", "RNN": "he s doing it right ."}
+{"fr": "vous etes fort elegant .", "reference": "you re very stylish .", "Transformer": "you re very sophisticated .", "RNN": "you re very sophisticated ."}
+{"fr": "vous avez probablement raison .", "reference": "you re probably right .", "Transformer": "you re probably right .", "RNN": "you re probably right ."}
+{"fr": "je ne suis pas impressionnee .", "reference": "i m not impressed .", "Transformer": "i m not impressed .", "RNN": "i m not impressed ."}
+{"fr": "nous sommes attaques .", "reference": "we re being attacked .", "Transformer": "we re always involved .", "RNN": "we re under attack ."}
+{"fr": "vous n etes pas les bienvenus ici .", "reference": "you re not welcome here .", "Transformer": "you re not welcome here .", "RNN": "you re not welcome here ."}
+{"fr": "vous n etes pas normales .", "reference": "you re not normal .", "Transformer": "you re not normal .", "RNN": "you re not bruised ."}
+{"fr": "nous ne faisons que commencer .", "reference": "we re just beginning .", "Transformer": "we re just trying .", "RNN": "we re just starting ."}
+{"fr": "il perd tout le temps son parapluie .", "reference": "he is always losing his umbrella .", "Transformer": "he is reading him with his own car .", "RNN": "he is always his his cellphone ."}
+{"fr": "il a hate de vous parler .", "reference": "he s eager to speak to you .", "Transformer": "he is used to seeing you .", "RNN": "he s looking forward to you ."}
+{"fr": "tu es responsable de ce que tu fais .", "reference": "you are responsible for what you do .", "Transformer": "you re responsible for him .", "RNN": "you re responsible for you think ."}
+{"fr": "nous sommes bourrees .", "reference": "we re smashed .", "Transformer": "we re sneaky .", "RNN": "we re plastered ."}
+{"fr": "vous etes cruelle .", "reference": "you re cruel .", "Transformer": "you re a funny .", "RNN": "you re cruel ."}
+{"fr": "vous etes trop tendues .", "reference": "you re too tense .", "Transformer": "you re too loud .", "RNN": "you re too tense ."}
+{"fr": "je suis pret quand tu l es .", "reference": "i m ready when you are .", "Transformer": "i m ready to you .", "RNN": "i m ready when you are ."}
+{"fr": "nous sommes ponctuelles .", "reference": "we re punctual .", "Transformer": "we re punctual .", "RNN": "we re punctual ."}
+{"fr": "je suis un artiste .", "reference": "i m an artist .", "Transformer": "i m a artist .", "RNN": "i m an artist ."}
+{"fr": "nous ne sommes pas vieux .", "reference": "we re not old .", "Transformer": "we re not old .", "RNN": "we re not old ."}
+{"fr": "je suis plutot heureux .", "reference": "i m fairly happy .", "Transformer": "i m pretty happy .", "RNN": "i m fairly happy ."}
+{"fr": "c est un enfant pourri gate .", "reference": "he is a spoiled child .", "Transformer": "he is a child of a child .", "RNN": "he s a spoil man ."}
+{"fr": "il a environ mon age .", "reference": "he is about my age .", "Transformer": "he s about my age .", "RNN": "he is about my age ."}
+{"fr": "elles sont differentes .", "reference": "they re different .", "Transformer": "they re different .", "RNN": "they re different ."}
+{"fr": "je crains que nous ayons un probleme .", "reference": "i m afraid we have a problem .", "Transformer": "i m afraid that she will go .", "RNN": "i m afraid we did a problem ."}
+{"fr": "je suis egalement heureuse .", "reference": "i m happy too .", "Transformer": "i m happy too .", "RNN": "i m happy ."}
+{"fr": "je ne rougis pas !", "reference": "i m not blushing !", "Transformer": "i m just making me .", "RNN": "i m not kidding ."}
+{"fr": "je ne suis pas un criminel .", "reference": "i m not a criminal .", "Transformer": "i m not a gambler .", "RNN": "i m not a criminal ."}
+{"fr": "nous en avons fini .", "reference": "we re done .", "Transformer": "we re done .", "RNN": "we re done ."}
+{"fr": "tu es encore en train de grandir .", "reference": "you re still growing .", "Transformer": "you re still alive .", "RNN": "you re still growing ."}
+{"fr": "il est vraiment lourd .", "reference": "he is thick as a brick .", "Transformer": "he is really young .", "RNN": "he is really into ."}
+{"fr": "vous etes minces .", "reference": "you re thin .", "Transformer": "you re lying .", "RNN": "you re incorrigible ."}
+{"fr": "il ne craint pas de mourir .", "reference": "he isn t afraid to die .", "Transformer": "he s not afraid of death .", "RNN": "he is not dying to die ."}
+{"fr": "nous n y sommes pas habitues .", "reference": "we re not used to it .", "Transformer": "we re not bored .", "RNN": "we re not involved ."}
+{"fr": "il est tres sensible a la critique .", "reference": "he is very sensitive to criticism .", "Transformer": "he is very sensitive to everyone .", "RNN": "he is very sensitive to criticism ."}
+{"fr": "nous n en avons pas encore termine .", "reference": "we re not done yet .", "Transformer": "we re not finished yet .", "RNN": "we re not finished yet ."}
+{"fr": "je ne suis pas occupe pour le moment .", "reference": "i m not busy right now .", "Transformer": "i m not busy now .", "RNN": "i m not busy right now ."}
+{"fr": "il a peur de faire des erreurs .", "reference": "he s afraid of making mistakes .", "Transformer": "he is afraid of french .", "RNN": "he is afraid of making mistakes ."}
+{"fr": "elle sourit et prit conge .", "reference": "she smiled and said goodbye .", "Transformer": "she scolded him in the book .", "RNN": "she smiled and and beautiful ."}
+{"fr": "je suis suffisamment grand .", "reference": "i m old enough .", "Transformer": "i m old enough .", "RNN": "i m strong enough ."}
+{"fr": "je suis votre et vous etes mien .", "reference": "i am yours and you are mine .", "Transformer": "i m your talented .", "RNN": "i am yours and you ."}
+{"fr": "vous n etes pas toubib .", "reference": "you re not a doctor .", "Transformer": "you re not a teacher .", "RNN": "you re not a doctor ."}
+{"fr": "nous sommes concurrents non partenaires .", "reference": "we re competitors not partners .", "Transformer": "we re afraid we can t we can .", "RNN": "we re competitor ."}
+{"fr": "c est toi la plus vieille .", "reference": "you re the oldest .", "Transformer": "you re the oldest .", "RNN": "you re the oldest ."}
+{"fr": "elle porte un chouette chapeau .", "reference": "she s wearing a nice hat .", "Transformer": "she is wearing a good person .", "RNN": "she s wearing a cool hat ."}
+{"fr": "je vais nager chaque jour .", "reference": "i m going to swim every day .", "Transformer": "i m going to late now .", "RNN": "i m going to swim every ."}
+{"fr": "il est frais emoulu de l ecole .", "reference": "he is fresh from college .", "Transformer": "he is fond of the truth .", "RNN": "he s fresh out of school school ."}
+{"fr": "elle parle couramment l anglais et le francais .", "reference": "she is fluent in english and french .", "Transformer": "she is fluent years english .", "RNN": "she s english french and french ."}
+{"fr": "il a des chances de gagner le jeu .", "reference": "he is likely to win the game .", "Transformer": "he is addicted to come .", "RNN": "he is likely to win the game ."}
+{"fr": "elle est au courant de mon projet secret .", "reference": "she is aware of my secret plan .", "Transformer": "she is in my own performance .", "RNN": "she s on the best friend ."}
+{"fr": "nous ne sommes pas tes parents .", "reference": "we re not your parents .", "Transformer": "we re not my own .", "RNN": "we re not your ."}
+{"fr": "ma vie pour une biere !", "reference": "i m dying for a beer !", "Transformer": "i m old for a car .", "RNN": "i m saving for a tr ."}
+{"fr": "tu es maigrichonne .", "reference": "you re skinny .", "Transformer": "you re skinny .", "RNN": "you re skinny ."}
+{"fr": "c est un homme dur en affaire .", "reference": "he is a hard man to deal with .", "Transformer": "he is a bad man now .", "RNN": "he s a man man ."}
+{"fr": "vous etes aveugle par l amour .", "reference": "you are blinded by love .", "Transformer": "you are disloyal .", "RNN": "you are blinded by love ."}
+{"fr": "je ne suis pas un expert .", "reference": "i m not an expert .", "Transformer": "i m not a letter .", "RNN": "i m not an expert ."}
+{"fr": "il est bon .", "reference": "he s good .", "Transformer": "he s good .", "RNN": "he is good at good ."}
+{"fr": "je suis egalement debutant .", "reference": "i m a beginner too .", "Transformer": "i m a talented .", "RNN": "i m retired too ."}
+{"fr": "j y songe encore .", "reference": "i m still thinking about it .", "Transformer": "i m still angry .", "RNN": "i m still still it ."}
+{"fr": "nous sommes tres excites .", "reference": "we re very excited .", "Transformer": "we re very lazy .", "RNN": "we re very excited ."}
+{"fr": "ils parlent en francais .", "reference": "they re speaking french .", "Transformer": "they re leaving now .", "RNN": "they re speaking french ."}
+{"fr": "c est un bon etudiant .", "reference": "he is a good student .", "Transformer": "he is a good student .", "RNN": "he s a good student ."}
+{"fr": "je suis trop gros .", "reference": "i m too fat .", "Transformer": "i m too fat .", "RNN": "i m too fat ."}
+{"fr": "je suis fort modeste .", "reference": "i m very modest .", "Transformer": "i m very fat .", "RNN": "i m very pretty ."}
+{"fr": "il est maintenant etudiant a la fac .", "reference": "he s now a college student .", "Transformer": "he is in the man now .", "RNN": "he s at the right now ."}
+{"fr": "tu ne restes pas ici si ?", "reference": "you re not staying here are you ?", "Transformer": "you re not worried aren t you ?", "RNN": "you re not staying here are you ?"}
+{"fr": "je suis fatiguee d ecrire .", "reference": "i m tired of writing .", "Transformer": "i m tired of tired .", "RNN": "i m tired of it ."}
+{"fr": "vous trichez .", "reference": "you re cheating .", "Transformer": "you re new .", "RNN": "you re mistaken ."}
+{"fr": "personne n est trop vieux pour apprendre .", "reference": "you re never too old to learn .", "Transformer": "i m really old for this .", "RNN": "i m too old for you ."}
+{"fr": "nous sommes en affaires avec de nombreux pays .", "reference": "we are doing business with many countries .", "Transformer": "we re in the terrible person .", "RNN": "we re on our fighting ."}
+{"fr": "elle restait la toute seule .", "reference": "she stayed here by herself .", "Transformer": "she is mad at all alone .", "RNN": "she smiled at the herself ."}
+{"fr": "on peut compter sur elle .", "reference": "she is a reliable person .", "Transformer": "we re getting sure .", "RNN": "she is amusing to her ."}
+{"fr": "je me fais trop vieux pour ce travail .", "reference": "i m getting too old for this job .", "Transformer": "i m so old for this .", "RNN": "i m too old for this job ."}
+{"fr": "je suis impatient de te revoir .", "reference": "i am looking forward to seeing you again .", "Transformer": "i m looking forward to seeing you again .", "RNN": "i m looking forward to seeing you again ."}
+{"fr": "j ai un peu sommeil .", "reference": "i m feeling kind of sleepy .", "Transformer": "i m a little hungry .", "RNN": "i m a little sleepy ."}
+{"fr": "vous etes fort bonne .", "reference": "you re very good .", "Transformer": "you re very good .", "RNN": "you re very good ."}
+{"fr": "je ne suis pas de garde demain .", "reference": "i am off duty tomorrow .", "Transformer": "i m not desperate tomorrow .", "RNN": "i m not from tomorrow ."}
+{"fr": "je suis un peu emeche .", "reference": "i m a bit tipsy .", "Transformer": "i m a little rational .", "RNN": "i m a bit tipsy ."}
+{"fr": "je te demande pardon pour tout .", "reference": "i m sorry for everything .", "Transformer": "i m asking you ?", "RNN": "i m saving money for you ."}
+{"fr": "je ne suis pas flic .", "reference": "i m not a cop .", "Transformer": "i m not late now .", "RNN": "i m not certain ."}
+{"fr": "je ne blague pas .", "reference": "i m not joking .", "Transformer": "i m not kidding .", "RNN": "i m not kidding ."}
+{"fr": "nous sommes en train de divorcer .", "reference": "we re getting divorced .", "Transformer": "we re ruthless .", "RNN": "we re divorced ."}
+{"fr": "nous sommes toutes en securite .", "reference": "we re all safe .", "Transformer": "we re all safe .", "RNN": "we re all safe ."}
+{"fr": "je ne suis pas occupe non plus .", "reference": "i m not busy either .", "Transformer": "i m not busy yet .", "RNN": "i m not busy either ."}
+{"fr": "vous etes tout a fait attirant .", "reference": "you re quite attractive .", "Transformer": "you re very attractive .", "RNN": "you re quite attractive ."}
+{"fr": "vous etes matinal .", "reference": "you re early .", "Transformer": "you re early .", "RNN": "you re early ."}
+{"fr": "vous etes plein de ressources .", "reference": "you re very resourceful .", "Transformer": "you re resourceful .", "RNN": "you re very resourceful ."}
+{"fr": "il se prepare pour le test .", "reference": "he is preparing for the test .", "Transformer": "he s leaving for the car .", "RNN": "he is making for the pool ."}
+{"fr": "elle est une artiste nee .", "reference": "she s a born artist .", "Transformer": "she is a artist .", "RNN": "she is a giftedifted ."}
+{"fr": "vous etes tres braves .", "reference": "you re very brave .", "Transformer": "you re very timid .", "RNN": "you re very brave ."}
+{"fr": "tu es tellement gentille !", "reference": "you re so sweet .", "Transformer": "you re so sweet .", "RNN": "you re so sweet ."}
+{"fr": "tu n es pas des leurs si ?", "reference": "you re not one of them are you ?", "Transformer": "you re not religious aren t you ?", "RNN": "you re not one of us are you ?"}
+{"fr": "je suis membre de ce club de tennis .", "reference": "i m in the tennis club .", "Transformer": "i m a good person now .", "RNN": "i m in the tennis club ."}
+{"fr": "ils vont pendre tom .", "reference": "they re going to hang tom .", "Transformer": "they re going to tom tom .", "RNN": "they re going to torture tom ."}
+{"fr": "j ai tres sommeil maintenant .", "reference": "i m very sleepy now .", "Transformer": "i m very hungry now .", "RNN": "i m very sleepy now ."}
+{"fr": "je suis en train de cuire du pain .", "reference": "i am baking bread .", "Transformer": "i m tough .", "RNN": "i m painting ."}
+{"fr": "il a huit ans .", "reference": "he s eight years old .", "Transformer": "he is old now .", "RNN": "he is eighteen ."}
+{"fr": "je ne suis pas en forme maintenant .", "reference": "i m not in good shape now .", "Transformer": "i m not late now .", "RNN": "i m not safe now ."}
+{"fr": "tu es une merveilleuse amie .", "reference": "you re a wonderful friend .", "Transformer": "you re such a friend .", "RNN": "you re a wonderful friend ."}
+{"fr": "nous nous faisons des idees .", "reference": "we re imagining things .", "Transformer": "we re going back back .", "RNN": "we re going shopping ."}
+{"fr": "il est derriere moi .", "reference": "he s after me .", "Transformer": "he s friends .", "RNN": "he s a me ."}
+{"fr": "c est vous qui avez plante cet arbre .", "reference": "you re the one who planted that tree .", "Transformer": "you re the one who trained me .", "RNN": "you re the one who planted that tree ."}
+{"fr": "ils sont etudiants .", "reference": "they re students .", "Transformer": "they re students .", "RNN": "they re students ."}
+{"fr": "je suis en train de danser .", "reference": "i m dancing .", "Transformer": "i m fasting .", "RNN": "i m dancing ."}
+{"fr": "tu es le professeur .", "reference": "you re the teacher .", "Transformer": "you re the teacher .", "RNN": "you re the teacher ."}
+{"fr": "nous sommes forts .", "reference": "we re strong .", "Transformer": "we re strong .", "RNN": "we re strong ."}
+{"fr": "je n ai pas peur des fantomes .", "reference": "i m not frightened of ghosts .", "Transformer": "i m not afraid of snakes .", "RNN": "i m not afraid ."}
+{"fr": "elle rale tout le temps .", "reference": "she s always grumbling .", "Transformer": "she scolded him .", "RNN": "she is always complaining ."}
+{"fr": "ca ne vous reussit pas .", "reference": "you re not good at this .", "Transformer": "you re not welcome .", "RNN": "you re not telling you ."}
+{"fr": "vous etes fort effrontee .", "reference": "you re very forward .", "Transformer": "you re very forward .", "RNN": "you re very forward ."}
+{"fr": "elle se met parfois a deprimer .", "reference": "she sometimes gets depressed .", "Transformer": "she is smarter than me .", "RNN": "she stood by herself ."}
+{"fr": "elles attendent toutes .", "reference": "they re all waiting .", "Transformer": "they re all right .", "RNN": "they re all lying ."}
+{"fr": "ca va pas le faire .", "reference": "we re not gonna make it .", "Transformer": "we re not going to go .", "RNN": "we re not going to do it ."}
+{"fr": "vous etes grande .", "reference": "you re big .", "Transformer": "you re big .", "RNN": "you re big ."}
+{"fr": "tu n es pas invite .", "reference": "you aren t invited .", "Transformer": "you re not invited .", "RNN": "you re not invited ."}
+{"fr": "il n est pas americain .", "reference": "he is not an american .", "Transformer": "he s not a american .", "RNN": "he isn t ."}
+{"fr": "vous etes allemands n est ce pas ?", "reference": "you re germans aren t you ?", "Transformer": "you re sorry aren t you ?", "RNN": "you re german aren t you ?"}
+{"fr": "je suis heureux de te voir .", "reference": "i m glad to see you .", "Transformer": "i m glad to see you .", "RNN": "i m happy to see you ."}
+{"fr": "moi aussi je suis un debutant .", "reference": "i m a beginner too .", "Transformer": "i m as a good person .", "RNN": "i m a beginner too ."}
+{"fr": "il est a l eglise en ce moment .", "reference": "he s at church right now .", "Transformer": "he is in love for us .", "RNN": "he is at cooking now ."}
+{"fr": "t a plus de bibine .", "reference": "you re out of booze .", "Transformer": "you re smarter than!", "RNN": "you re out of booze ."}
+{"fr": "tu le fais de travers !", "reference": "you re doing it wrong !", "Transformer": "you re leaving with me .", "RNN": "you re such an idiot !"}
+{"fr": "tu es calme .", "reference": "you re quiet .", "Transformer": "you re playing me .", "RNN": "you re hiding ."}
+{"fr": "je ne vais pas fermer la porte .", "reference": "i m not going to close the door .", "Transformer": "i m not going to go .", "RNN": "i m not telling the door ."}
+{"fr": "je ne mange pas ca .", "reference": "i m not eating this .", "Transformer": "i m not doing this .", "RNN": "i m not talking ."}
+{"fr": "c est un ecrivain de talent .", "reference": "he s a talented writer .", "Transformer": "he s a liar .", "RNN": "he s a untalented ."}
+{"fr": "j ai peur des araignees .", "reference": "i m afraid of spiders .", "Transformer": "i m afraid of being french .", "RNN": "i m afraids ."}
+{"fr": "c est mon vieil ami .", "reference": "he is my old friend .", "Transformer": "he s my old old .", "RNN": "he s my friend ."}
+{"fr": "elle est desormais medecin .", "reference": "she s a doctor now .", "Transformer": "she is a teacher now .", "RNN": "she s a doctor ."}
+{"fr": "je suis preoccupee .", "reference": "i m concerned .", "Transformer": "i m worried .", "RNN": "i m concerned ."}
+{"fr": "je suis la fille d un gentilhomme .", "reference": "i am a gentleman s daughter .", "Transformer": "i m the only real girl .", "RNN": "i m the girl ."}
+{"fr": "ce n est pas moi le probleme .", "reference": "i m not the problem .", "Transformer": "i m not the time now .", "RNN": "she s not the problem ."}
+{"fr": "vous etes inoubliable .", "reference": "you re unforgettable .", "Transformer": "you re surrounded .", "RNN": "you re unforgettable ."}
+{"fr": "je n en suis pas trop convaincu .", "reference": "i m not too convinced .", "Transformer": "i m not too ready .", "RNN": "i m not convinced about that ."}
+{"fr": "tu es tres raffinee .", "reference": "you re very sophisticated .", "Transformer": "you re very sophisticated .", "RNN": "you re very sophisticated ."}
+{"fr": "vous etes tous hypocrites .", "reference": "you re all hypocritical .", "Transformer": "you re all dead .", "RNN": "you re all mad ."}
+{"fr": "je suis aussi choquee que toi .", "reference": "i m as shocked as you are .", "Transformer": "i m as strong as you are .", "RNN": "i m as old as you ."}
+{"fr": "nous sommes piegees .", "reference": "we re trapped .", "Transformer": "we re surrounded .", "RNN": "we re committed ."}
+{"fr": "il est plutot optimiste .", "reference": "he is rather optimistic .", "Transformer": "he is kind of a artist .", "RNN": "he is kind of optimist ."}
+{"fr": "elle pue .", "reference": "she smells bad .", "Transformer": "she s innocent .", "RNN": "she is innocent ."}
+{"fr": "il ne va pas progresser .", "reference": "he is not going to get ahead .", "Transformer": "he is not going to die .", "RNN": "he s not going ."}
+{"fr": "je ne vais plus le faire .", "reference": "i m not doing it anymore .", "Transformer": "i m not going to do it .", "RNN": "i m not going to do it ."}

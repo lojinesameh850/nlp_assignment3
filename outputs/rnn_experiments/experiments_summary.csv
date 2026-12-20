@@ -1,0 +1,16 @@
+name,model,group,description,params,best_epoch,best_val_loss,best_val_ppl,test_bleu_greedy,test_bleu_beam,beam_size,train_time_sec,epochs_run,seed,output_dir
+t_baseline,transformer,baseline,"PDF baseline (d=32, 4 heads, 3+3 layers, drop 0.1, lr 1e-3)",295936,10,1.58474,4.878,33.392,34.993,3,199.0,10,42,outputs/experiments/t_baseline
+t_hidden_64,transformer,hidden,hidden_size 64 (ffn 256),763904,10,1.28167,3.603,49.959,51.157,3,293.1,10,42,outputs/experiments/t_hidden_64
+t_hidden_128,transformer,hidden,hidden_size 128 (ffn 512),2215936,10,1.28712,3.622,51.31,51.36,3,576.2,10,42,outputs/experiments/t_hidden_128
+t_heads_8,transformer,heads,8 attention heads,295936,10,1.60877,4.997,32.644,34.094,3,201.3,10,42,outputs/experiments/t_heads_8
+t_layers_2,transformer,layers,2 encoder + 2 decoder layers,266240,10,1.53574,4.645,39.997,39.918,3,135.0,10,42,outputs/experiments/t_layers_2
+t_layers_4,transformer,layers,4 encoder + 4 decoder layers,325632,10,1.67904,5.36,28.758,29.452,3,225.4,10,42,outputs/experiments/t_layers_4
+t_dropout_0.0,transformer,dropout,hidden dropout 0.0,295936,10,1.54287,4.678,36.288,38.022,3,147.1,10,42,outputs/experiments/t_dropout_0.0
+t_dropout_0.2,transformer,dropout,hidden dropout 0.2,295936,10,1.66287,5.274,28.25,31.869,3,184.6,10,42,outputs/experiments/t_dropout_0.2
+t_lr_5e-4,transformer,lr,learning rate 5e-4,295936,10,1.97824,7.23,17.632,21.043,3,179.8,10,42,outputs/experiments/t_lr_5e-4
+t_lr_2e-3,transformer,lr,learning rate 2e-3,295936,10,1.38281,3.986,43.661,44.733,3,180.2,10,42,outputs/experiments/t_lr_2e-3
+t_maxlen_16,transformer,maxlen,max_sequence_length 16,294912,10,1.58385,4.874,36.161,38.612,3,179.6,10,42,outputs/experiments/t_maxlen_16
+t_maxlen_48,transformer,maxlen,max_sequence_length 48,296960,10,1.58362,4.873,33.69,36.384,3,196.4,10,42,outputs/experiments/t_maxlen_48
+r_baseline,rnn,baseline,"PDF baseline (emb 256, hidden 512, bi, 1 layer, drop 0.3, lr 1e-3)",16041088,4,1.17219,3.229,51.804,54.058,3,4007.7,10,42,outputs/experiments/r_baseline
+r_embed_128,rnn,embed,embed_size 128,14025856,7,1.19327,3.298,55.533,56.11,3,3459.2,10,42,outputs/experiments/r_embed_128
+r_layers_2,rnn,layers,2 LSTM layers,24441984,6,1.39871,4.05,45.005,45.872,3,5813.5,10,42,outputs/experiments/r_layers_2

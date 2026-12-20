@@ -1,30 +1,3 @@
-"""Greedy & Beam Search decoding for BOTH models (Section 8 — Member 3, Notes 6 & 7).
-
-Both models expose the same contract (see LAB3_SECTIONING §3):
-    Transformer: memory, src_mask = model.encode(src)
-                 logits, cross    = model.decode_step(prefix (n,t), memory, src_mask, return_attentions=True)
-    RNN:         enc_out, state, mask = model.encode(src, src_lengths)
-                 logits, state, attn  = model.decode_step(prev_token (n,), state, enc_out, mask)
-A tiny "stepper" adapter hides the difference, so ONE greedy and ONE beam-search
-implementation serve both architectures.
-
-Beam search (from scratch)
---------------------------
-* Hypothesis score = sum of token log-probabilities.
-* Every step, all active hypotheses are expanded over the whole vocabulary and the
-  `beam_size` best (hypothesis, token) pairs are kept. A pair whose token is EOS moves to
-  the `finished` list and is NOT expanded any more; the rest stay active, so the number
-  of active beams can shrink below `beam_size`.
-* Length normalisation (GNMT, Wu et al. 2016):
-        score = log P(y|x) / lp(len),   lp(len) = ((5 + len) / 6) ** alpha
-  Without it, beam search prefers very short outputs (each extra token adds a negative
-  log-prob). alpha = 0 disables it (pure log-probability); 0.6 is the GNMT default.
-* Stopping: when the best finished score >= the best active score, or no beam is active,
-  or `max_len` is reached. With alpha = 0 active scores can only decrease, so this stop
-  is exact (beam >= greedy in log-probability). With alpha > 0 it is the usual heuristic.
-* beam_size = 1 is exactly greedy decoding.
-"""
-
 import re
 import time
 import unicodedata
@@ -34,12 +7,9 @@ from typing import Any, List, Optional, Tuple
 import torch
 import torch.nn.functional as F
 
-METASPACE = "\u2581"  # "▁", word-start marker of the course BPE tokenizers
+METASPACE = "\u2581" 
 
 
-# ---------------------------------------------------------------------------
-# Text helpers
-# ---------------------------------------------------------------------------
 
 def detokenize(text: str) -> str:
     """'▁i ▁m ▁pie ces' -> 'i m pieces' (the course tokenizers have no decoder)."""
@@ -61,9 +31,7 @@ def normalize_text(text: str) -> str:
     return " ".join(text.split())
 
 
-# ---------------------------------------------------------------------------
-# Model adapters
-# ---------------------------------------------------------------------------
+
 
 def is_rnn(model: torch.nn.Module) -> bool:
     return model.__class__.__name__ == "RNNSeq2Seq"
@@ -120,9 +88,6 @@ def _make_stepper(model, src: torch.Tensor, layer: int):
     return _RNNStepper(model, src) if is_rnn(model) else _TransformerStepper(model, src, layer)
 
 
-# ---------------------------------------------------------------------------
-# Results
-# ---------------------------------------------------------------------------
 
 @dataclass
 class DecodeResult:
@@ -174,11 +139,6 @@ def _finalize(hyp_tokens, logp, score, attn_rows, eos_id, complete, keep_attenti
         avg = heads.mean(dim=1)                     # (T, S)
     return DecodeResult(ids, float(logp), float(score), avg, heads, complete)
 
-
-# ---------------------------------------------------------------------------
-# Greedy
-# ---------------------------------------------------------------------------
-
 @torch.no_grad()
 def greedy_decode(model, src, bos_id=None, eos_id=None, max_len=None,
                   return_attention=True, layer=-1) -> DecodeResult:
@@ -200,9 +160,7 @@ def greedy_decode(model, src, bos_id=None, eos_id=None, max_len=None,
     return _finalize(tokens, logp, logp, rows, eos_id, complete, return_attention)
 
 
-# ---------------------------------------------------------------------------
-# Beam search
-# ---------------------------------------------------------------------------
+
 
 @torch.no_grad()
 def beam_search_decode(model, src, bos_id=None, eos_id=None, beam_size: int = 3,
@@ -263,9 +221,6 @@ def beam_search_decode(model, src, bos_id=None, eos_id=None, beam_size: int = 3,
                      best.complete, return_attention)
 
 
-# ---------------------------------------------------------------------------
-# Text-level convenience (used by translate_live, visualize, evaluate)
-# ---------------------------------------------------------------------------
 
 @dataclass
 class TranslationOutput:

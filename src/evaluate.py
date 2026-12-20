@@ -1,19 +1,3 @@
-"""From-scratch BLEU + test-set evaluation of both models (Section 9 — Member 3, Note 6).
-
-BLEU (Papineni et al. 2002)
-    p_n  = sum(clipped n-gram matches) / sum(candidate n-grams)     n = 1..4
-           (a candidate n-gram is credited at most as often as it occurs in a reference)
-    BP   = 1                      if c >= r
-           exp(1 - r / c)         if c <  r        (c = candidate length, r = closest reference length)
-    BLEU = BP * exp( (1/4) * sum_n log p_n )                          reported x100
-Corpus BLEU sums the counts over all sentences BEFORE dividing (not an average of sentence
-scores). Sentence BLEU uses add-one smoothing for n >= 2 (Lin & Och 2004) so that short
-sentences with no 4-gram match do not collapse to 0.
-
-    python -m src.evaluate --transformer-ckpt checkpoints/transformer_base/best.pt \
-        --rnn-ckpt checkpoints/rnn_base/best.pt --beam-sizes 1 3 5 --output outputs/eval_results.json
-"""
-
 import argparse
 import json
 import math
@@ -29,9 +13,6 @@ from src.decode import translate_text
 Refs = Union[str, Sequence[str]]
 
 
-# ---------------------------------------------------------------------------
-# BLEU
-# ---------------------------------------------------------------------------
 
 def _ngrams(tokens: Sequence[str], n: int) -> Counter:
     return Counter(tuple(tokens[i:i + n]) for i in range(len(tokens) - n + 1))
@@ -94,9 +75,6 @@ def corpus_bleu(hypotheses: Sequence[str], references: Sequence[Refs],
     return _bleu_from_stats(matches, totals, hyp_len, ref_len, max_n, smooth)
 
 
-# ---------------------------------------------------------------------------
-# Model evaluation
-# ---------------------------------------------------------------------------
 
 def evaluate_model(model, src_tok, tgt_tok, pairs: Sequence[Tuple[str, str]], beam_size: int = 1,
                    length_penalty: float = 0.6, max_samples: Optional[int] = None,
