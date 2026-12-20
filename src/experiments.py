@@ -54,9 +54,7 @@ EXPERIMENTS: List[Experiment] = [
     _exp("transformer", "maxlen", "48", "max_sequence_length 48", "--max-len", "48"),
     _exp("rnn", "baseline", "", "PDF baseline (emb 256, hidden 512, bi, 1 layer, drop 0.3, lr 1e-3)"),
     _exp("rnn", "embed", "128", "embed_size 128", "--embed-size", "128"),
-    _exp("rnn", "hidden", "256", "hidden_size 256", "--hidden-size", "256"),
     _exp("rnn", "layers", "2", "2 LSTM layers", "--num-layers", "2"),
-    _exp("rnn", "dropout", "0.5", "lstm_dropout 0.5", "--dropout", "0.5"),
     _exp("rnn", "bidir", "off", "unidirectional encoder", "--no-bidirectional"),
 ]
 
