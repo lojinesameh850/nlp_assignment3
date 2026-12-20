@@ -1,0 +1,15 @@
+{
+  "name": "t_lr_5e-4",
+  "group": "learning_rate",
+  "description": "learning_rate=5e-4",
+  "params": 295936,
+  "best_epoch": 10,
+  "train_loss_at_best": 1.8807,
+  "best_val_loss": 1.9724,
+  "best_val_ppl": 7.19,
+  "val_train_gap_last": 0.0917,
+  "train_time_sec": 98.6,
+  "epochs_run": 10,
+  "seed": 42,
+  "output_dir": "outputs/transformer_experiments/t_lr_5e-4"
+}

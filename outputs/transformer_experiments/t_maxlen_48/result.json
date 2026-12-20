@@ -1,0 +1,15 @@
+{
+  "name": "t_maxlen_48",
+  "group": "max_sequence_length",
+  "description": "max_sequence_length=48",
+  "params": 296960,
+  "best_epoch": 10,
+  "train_loss_at_best": 1.3031,
+  "best_val_loss": 1.5906,
+  "best_val_ppl": 4.91,
+  "val_train_gap_last": 0.2875,
+  "train_time_sec": 139.0,
+  "epochs_run": 10,
+  "seed": 42,
+  "output_dir": "outputs/transformer_experiments/t_maxlen_48"
+}

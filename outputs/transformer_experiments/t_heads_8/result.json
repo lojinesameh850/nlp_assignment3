@@ -1,0 +1,15 @@
+{
+  "name": "t_heads_8",
+  "group": "num_attention_heads",
+  "description": "num_attention_heads=8 (head_dim=4)",
+  "params": 295936,
+  "best_epoch": 10,
+  "train_loss_at_best": 1.3288,
+  "best_val_loss": 1.6161,
+  "best_val_ppl": 5.03,
+  "val_train_gap_last": 0.2874,
+  "train_time_sec": 118.4,
+  "epochs_run": 10,
+  "seed": 42,
+  "output_dir": "outputs/transformer_experiments/t_heads_8"
+}

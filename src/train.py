@@ -346,7 +346,8 @@ def parse_args(argv: Optional[Sequence[str]] = None) -> argparse.Namespace:
     hp.add_argument("--dec-layers", type=int, default=None)
     hp.add_argument("--embed-size", type=int, default=None)
     hp.add_argument("--num-layers", type=int, default=None)
-    hp.add_argument("--bidirectional", action=argparse.BooleanOptionalAction, default=None)
+    hp.add_argument("--bidirectional", dest="bidirectional", action="store_true", default=None)
+    hp.add_argument("--no-bidirectional", dest="bidirectional", action="store_false", default=None)
 
     tr = p.add_argument_group("training")
     tr.add_argument("--teacher-forcing", type=float, default=1.0,

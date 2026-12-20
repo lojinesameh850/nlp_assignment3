@@ -1,0 +1,15 @@
+{
+  "name": "t_hidden_64",
+  "group": "hidden_size",
+  "description": "hidden_size=64, intermediate_size=256 (4x)",
+  "params": 763904,
+  "best_epoch": 10,
+  "train_loss_at_best": 0.7544,
+  "best_val_loss": 1.3045,
+  "best_val_ppl": 3.69,
+  "val_train_gap_last": 0.5501,
+  "train_time_sec": 127.7,
+  "epochs_run": 10,
+  "seed": 42,
+  "output_dir": "outputs/transformer_experiments/t_hidden_64"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "t_hidden_128",
+  "group": "hidden_size",
+  "description": "hidden_size=128, intermediate_size=512 (4x)",
+  "params": 2215936,
+  "best_epoch": 9,
+  "train_loss_at_best": 0.6913,
+  "best_val_loss": 1.3014,
+  "best_val_ppl": 3.67,
+  "val_train_gap_last": 0.7429,
+  "train_time_sec": 248.8,
+  "epochs_run": 10,
+  "seed": 42,
+  "output_dir": "outputs/transformer_experiments/t_hidden_128"
+}

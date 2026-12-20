@@ -1,0 +1,15 @@
+{
+  "name": "t_baseline",
+  "group": "baseline",
+  "description": "PDF baseline (d=32, ff=128, heads=4, enc=3, dec=3, max_len=32, drop=0.1, bs=32, lr=1e-3, epochs=10)",
+  "params": 295936,
+  "best_epoch": 10,
+  "train_loss_at_best": 1.3239,
+  "best_val_loss": 1.5835,
+  "best_val_ppl": 4.87,
+  "val_train_gap_last": 0.2596,
+  "train_time_sec": 109.4,
+  "epochs_run": 10,
+  "seed": 42,
+  "output_dir": "outputs/transformer_experiments/t_baseline"
+}

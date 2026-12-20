@@ -1,0 +1,13 @@
+name,group,description,params,best_epoch,train_loss_at_best,best_val_loss,best_val_ppl,val_train_gap_last,train_time_sec,epochs_run,seed,output_dir
+t_baseline,baseline,"PDF baseline (d=32, ff=128, heads=4, enc=3, dec=3, max_len=32, drop=0.1, bs=32, lr=1e-3, epochs=10)",295936,10,1.3239,1.5835,4.87,0.2596,109.4,10,42,outputs/transformer_experiments/t_baseline
+t_hidden_64,hidden_size,"hidden_size=64, intermediate_size=256 (4x)",763904,10,0.7544,1.3045,3.69,0.5501,127.7,10,42,outputs/transformer_experiments/t_hidden_64
+t_hidden_128,hidden_size,"hidden_size=128, intermediate_size=512 (4x)",2215936,9,0.6913,1.3014,3.67,0.7429,248.8,10,42,outputs/transformer_experiments/t_hidden_128
+t_heads_8,num_attention_heads,num_attention_heads=8 (head_dim=4),295936,10,1.3288,1.6161,5.03,0.2874,118.4,10,42,outputs/transformer_experiments/t_heads_8
+t_layers_2,num_layers,"num_encoder_layers=2, num_decoder_layers=2",266240,10,1.1571,1.4937,4.45,0.3366,100.6,10,42,outputs/transformer_experiments/t_layers_2
+t_layers_4,num_layers,"num_encoder_layers=4, num_decoder_layers=4",325632,10,1.4652,1.6851,5.39,0.2199,60.5,10,42,outputs/transformer_experiments/t_layers_4
+t_dropout_0.0,hidden_dropout_prob,hidden_dropout_prob=0.0,295936,10,1.013,1.5414,4.67,0.5284,126.9,10,42,outputs/transformer_experiments/t_dropout_0.0
+t_dropout_0.2,hidden_dropout_prob,hidden_dropout_prob=0.2,295936,10,1.546,1.715,5.56,0.169,128.9,10,42,outputs/transformer_experiments/t_dropout_0.2
+t_lr_5e-4,learning_rate,learning_rate=5e-4,295936,10,1.8807,1.9724,7.19,0.0917,98.6,10,42,outputs/transformer_experiments/t_lr_5e-4
+t_lr_2e-3,learning_rate,learning_rate=2e-3,295936,10,0.9391,1.4602,4.31,0.5211,94.2,10,42,outputs/transformer_experiments/t_lr_2e-3
+t_maxlen_16,max_sequence_length,max_sequence_length=16,294912,10,1.2652,1.5566,4.74,0.2914,108.1,10,42,outputs/transformer_experiments/t_maxlen_16
+t_maxlen_48,max_sequence_length,max_sequence_length=48,296960,10,1.3031,1.5906,4.91,0.2875,139.0,10,42,outputs/transformer_experiments/t_maxlen_48

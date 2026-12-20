@@ -1,0 +1,15 @@
+{
+  "name": "t_lr_2e-3",
+  "group": "learning_rate",
+  "description": "learning_rate=2e-3",
+  "params": 295936,
+  "best_epoch": 10,
+  "train_loss_at_best": 0.9391,
+  "best_val_loss": 1.4602,
+  "best_val_ppl": 4.31,
+  "val_train_gap_last": 0.5211,
+  "train_time_sec": 94.2,
+  "epochs_run": 10,
+  "seed": 42,
+  "output_dir": "outputs/transformer_experiments/t_lr_2e-3"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "t_dropout_0.2",
+  "group": "hidden_dropout_prob",
+  "description": "hidden_dropout_prob=0.2",
+  "params": 295936,
+  "best_epoch": 10,
+  "train_loss_at_best": 1.546,
+  "best_val_loss": 1.715,
+  "best_val_ppl": 5.56,
+  "val_train_gap_last": 0.169,
+  "train_time_sec": 128.9,
+  "epochs_run": 10,
+  "seed": 42,
+  "output_dir": "outputs/transformer_experiments/t_dropout_0.2"
+}
