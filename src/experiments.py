@@ -56,11 +56,8 @@ EXPERIMENTS: List[Experiment] = [
     _exp("rnn", "embed", "128", "embed_size 128", "--embed-size", "128"),
     _exp("rnn", "hidden", "256", "hidden_size 256", "--hidden-size", "256"),
     _exp("rnn", "layers", "2", "2 LSTM layers", "--num-layers", "2"),
-    _exp("rnn", "dropout", "0.1", "lstm_dropout 0.1", "--dropout", "0.1"),
     _exp("rnn", "dropout", "0.5", "lstm_dropout 0.5", "--dropout", "0.5"),
     _exp("rnn", "bidir", "off", "unidirectional encoder", "--no-bidirectional"),
-    _exp("rnn", "lr", "5e-4", "learning rate 5e-4", "--lr", "5e-4"),
-    _exp("rnn", "lr", "2e-3", "learning rate 2e-3", "--lr", "2e-3"),
 ]
 
 DATA_FLAGS = ["src_tok", "tgt_tok", "train_src", "train_tgt", "val_src", "val_tgt",
